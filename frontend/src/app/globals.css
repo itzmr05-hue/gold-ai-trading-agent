@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#080b12;color:#e8edf5;font-family:Arial,sans-serif}.panel{background:#111722;border:1px solid #273244;border-radius:14px;padding:16px}.muted{color:#93a1b5}.btn{background:#d5a84b;color:#10131a;padding:10px 14px;border-radius:9px;font-weight:700}.field{background:#090e17;border:1px solid #344155;border-radius:8px;padding:10px;color:white;width:100%}
